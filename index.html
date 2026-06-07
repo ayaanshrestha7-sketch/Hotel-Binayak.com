@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hotel Binayak and Family Home — a boutique retreat in Changunarayan, Nepal. Enjoy stunning valley views, warm hospitality, delicious local cuisine, and a peaceful family atmosphere. Book your stay today." />
+  <meta name="keywords" content="Hotel Binayak, Changunarayan hotel, Nepal boutique hotel, family hotel Nepal, Bhaktapur accommodation, Newari heritage hotel" />
+  <meta property="og:title" content="Hotel Binayak & Family Home | Changunarayan, Nepal" />
+  <meta property="og:description" content="Experience authentic Nepali hospitality with breathtaking valley views at Hotel Binayak, nestled in the UNESCO heritage town of Changunarayan." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hotelbinayak.com/" />
+  <meta property="og:image" content="images/hero-bg.png" />
+  <meta name="theme-color" content="#1a2e1a" />
+  <link rel="canonical" href="https://hotelbinayak.com/" />
+  <title>Hotel Binayak &amp; Family Home | Changunarayan, Nepal</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+
+  <!-- Google Fonts — loads from internet when online -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="navbar" id="navbar" data-section="home">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#home" class="nav-logo" aria-label="Hotel Binayak Home">
+        <span class="logo-icon">✦</span>
+        <div class="logo-text">
+          <span class="logo-name">Hotel Binayak</span>
+          <span class="logo-sub">& Family Home</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#rooms" class="nav-link">Rooms</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <span class="nav-section-pill" id="nav-section-pill" aria-hidden="true">Home</span>
+
+      <a href="#contact" class="btn-book-nav" id="book-now-nav">Book Now</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="ham-bar"></span>
+        <span class="ham-bar"></span>
+        <span class="ham-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home" aria-label="Welcome to Hotel Binayak">
+      <div class="hero-bg" id="hero-bg" aria-hidden="true">
+        <img src="images/hero-bg.png" alt="Aerial view of Changunarayan hills and lush greenery" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">
+          <span class="eyebrow-star">★★★★★</span> Changunarayan, Nepal
+        </p>
+        <h1 class="hero-headline">
+          Where Home Meets <br />
+          <em>Heaven's View</em>
+        </h1>
+        <p class="hero-subtext">
+          Nestled in the UNESCO heritage hills of Changunarayan, Hotel Binayak & Family Home offers warm Nepali hospitality, breathtaking valley vistas, and flavours that will linger in your heart long after you leave.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary" id="hero-book-btn">Book Your Stay</a>
+          <a href="#about" class="btn-outline" id="hero-discover-btn">Discover More</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">5.0</span>
+            <span class="stat-label">Star Rating</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Happy Guests</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num">∞</span>
+            <span class="stat-label">Memories Made</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-label">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about section-pad" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="about-images" aria-hidden="true">
+            <div class="about-img-main">
+              <img src="images/hotel-exterior.png" alt="Hotel Binayak exterior at dusk with warm lantern light" loading="lazy" />
+            </div>
+            <div class="about-img-secondary">
+              <img src="images/terrace-view.png" alt="Panoramic terrace view overlooking Changunarayan valley" loading="lazy" />
+              <div class="about-badge">
+                <span class="badge-icon">✦</span>
+                <span>Established with Love</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p class="section-eyebrow">Our Story</p>
+            <h2 id="about-heading" class="section-title">A Family Home in the Heart of Heritage</h2>
+            <div class="about-text">
+              <p>
+                Perched above the ancient UNESCO World Heritage town of Changunarayan — one of Nepal's oldest and most sacred settlements — Hotel Binayak & Family Home is far more than a place to sleep. It is a sanctuary where culture, nature, and genuine human warmth converge.
+              </p>
+              <p>
+                Our founders dreamed of a retreat that felt like coming home: where guests are greeted by name, where mornings begin with the scent of freshly brewed Himalayan tea and a breakfast so delicious our guests call it <em>"mithooo"</em> — the Nepali word for something wonderfully, deeply tasty.
+              </p>
+              <p>
+                Whether you arrive as solo travellers, families celebrating milestones, or wedding parties seeking a memorable backdrop, you will find that every corner of Binayak carries the same spirit — unhurried, heartfelt, and utterly beautiful.
+              </p>
+            </div>
+            <ul class="about-features" role="list">
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">🌿</span>
+                <span>UNESCO Heritage Location</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">🍽️</span>
+                <span>Authentic Local Cuisine</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">🏡</span>
+                <span>Family & Wedding Events</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">🌄</span>
+                <span>Panoramic Valley Views</span>
+              </li>
+            </ul>
+            <a href="#rooms" class="btn-primary" id="about-rooms-btn">Explore Our Rooms</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE STRIP ========== -->
+    <section class="experience-strip" aria-label="Hotel highlights">
+      <div class="strip-item">
+        <span class="strip-icon" aria-hidden="true">🌅</span>
+        <h3>Breathtaking Views</h3>
+        <p>Wake up to misty valley panoramas that stretch across the Kathmandu hills</p>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon" aria-hidden="true">🤝</span>
+        <h3>Warm Hospitality</h3>
+        <p>Every guest is treated as family — attentive, personal, and deeply caring</p>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon" aria-hidden="true">🍛</span>
+        <h3>Delicious Food</h3>
+        <p>Savour local Newari flavours and hearty breakfasts crafted with love</p>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon" aria-hidden="true">🕌</span>
+        <h3>Heritage Culture</h3>
+        <p>Immerse in thousands of years of Newari heritage right at your doorstep</p>
+      </div>
+    </section>
+
+    <!-- ========== ROOMS SECTION ========== -->
+    <section class="rooms section-pad" id="rooms" aria-labelledby="rooms-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Accommodation</p>
+          <h2 id="rooms-heading" class="section-title">Rest in Comfort &amp; Style</h2>
+          <p class="section-subtitle">Each room is thoughtfully designed to blend traditional Nepali aesthetics with every modern comfort you deserve.</p>
+        </div>
+
+        <div class="rooms-grid">
+
+          <!-- Deluxe Valley Room -->
+          <article class="room-card" id="room-deluxe">
+            <div class="room-img-wrap">
+              <img src="images/room-deluxe.png" alt="Deluxe room with panoramic hill view and Nepali decor" loading="lazy" />
+              <div class="room-tag">Most Popular</div>
+            </div>
+            <div class="room-body">
+              <h3 class="room-name">Deluxe Valley Room</h3>
+              <p class="room-desc">Spacious retreat featuring handwoven Nepali textiles, a plush king bed, and floor-to-ceiling windows framing the rolling green hills.</p>
+              <ul class="room-amenities" role="list">
+                <li>King Bed</li>
+                <li>Valley View</li>
+                <li>En-Suite Bath</li>
+                <li>Free Wi-Fi</li>
+                <li>Daily Breakfast</li>
+              </ul>
+              <div class="room-cta-row">
+                <button class="btn-room-details" data-modal="modal-deluxe" aria-haspopup="dialog">View Details</button>
+                <a href="#contact" class="btn-room" id="book-deluxe">Enquire &amp; Book</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Family Heritage Suite -->
+          <article class="room-card" id="room-family">
+            <div class="room-img-wrap">
+              <img src="images/family-suite.png" alt="Family suite with two beds and traditional Nepali artwork" loading="lazy" />
+              <div class="room-tag room-tag-family">Family Favourite</div>
+            </div>
+            <div class="room-body">
+              <h3 class="room-name">Family Heritage Suite</h3>
+              <p class="room-desc">Generously proportioned suite for families and groups, featuring two premium beds, a cosy seating nook, and original Changunarayan artwork.</p>
+              <ul class="room-amenities" role="list">
+                <li>Twin/Double Beds</li>
+                <li>Seating Lounge</li>
+                <li>Heritage Artwork</li>
+                <li>Free Wi-Fi</li>
+                <li>Daily Breakfast</li>
+              </ul>
+              <div class="room-cta-row">
+                <button class="btn-room-details" data-modal="modal-family" aria-haspopup="dialog">View Details</button>
+                <a href="#contact" class="btn-room" id="book-family">Enquire &amp; Book</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Family Program (formerly Mithooo Breakfast) -->
+          <article class="room-card" id="room-program">
+            <div class="room-img-wrap">
+              <img src="images/breakfast.png" alt="Traditional Nepali family breakfast spread with local ingredients" loading="lazy" />
+              <div class="room-tag room-tag-dining">Family Program</div>
+            </div>
+            <div class="room-body">
+              <h3 class="room-name">Family Breakfast Program</h3>
+              <p class="room-desc">Our celebrated family-style breakfast program brings everyone to the table. A lovingly prepared Nepali spread — sel roti, farm eggs, seasonal vegetables, Himalayan dairy &amp; fragrant tea.</p>
+              <ul class="room-amenities" role="list">
+                <li>Nepali Cuisine</li>
+                <li>Farm Fresh</li>
+                <li>Himalayan Tea</li>
+                <li>Vegetarian Options</li>
+                <li>Terrace Dining</li>
+              </ul>
+              <div class="room-cta-row">
+                <button class="btn-room-details" data-modal="modal-program" aria-haspopup="dialog">View Details</button>
+                <a href="#contact" class="btn-room" id="book-dining">Reserve a Table</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ROOM DETAIL MODALS ========== -->
+
+    <!-- Modal: Deluxe Valley Room -->
+    <div class="room-modal" id="modal-deluxe" role="dialog" aria-modal="true" aria-labelledby="modal-deluxe-title" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel">
+        <button class="modal-close" data-close-modal aria-label="Close room details">✕</button>
+        <div class="modal-hero-img">
+          <img src="images/room-deluxe.png" alt="Deluxe Valley Room interior" loading="lazy" />
+          <div class="modal-tag">Most Popular</div>
+        </div>
+        <div class="modal-content">
+          <p class="modal-eyebrow">Accommodation · Deluxe</p>
+          <h2 id="modal-deluxe-title" class="modal-title">Deluxe Valley Room</h2>
+          <p class="modal-intro">Your private sanctuary above the heritage hills — designed for those who want space, serenity, and sweeping views all in one.</p>
+
+          <div class="modal-section">
+            <h3 class="modal-section-title">About This Room</h3>
+            <p>The Deluxe Valley Room is our signature offering — a spacious, light-filled retreat adorned with handwoven Nepali textiles and hand-crafted wooden furniture. Floor-to-ceiling windows frame the rolling green hills of Changunarayan, creating a living painting that changes with the light of every hour.</p>
+            <p>Designed for couples, solo travellers, and anyone seeking a calm escape, the room blends traditional Newari aesthetic sensibilities with modern comforts. Wake to mist rising over the valley, enjoy your morning tea on the private balcony, and fall asleep to the gentle sounds of the Himalayan foothills.</p>
+          </div>
+
+          <div class="modal-amenities-grid">
+            <div class="modal-amenity"><span>🛏️</span><div><strong>King Bed</strong><p>Plush pillow-top king with premium linen</p></div></div>
+            <div class="modal-amenity"><span>🌄</span><div><strong>Valley View</strong><p>Panoramic windows overlooking the green hills</p></div></div>
+            <div class="modal-amenity"><span>🚿</span><div><strong>En-Suite Bathroom</strong><p>Hot shower, premium toiletries, fluffy towels</p></div></div>
+            <div class="modal-amenity"><span>📶</span><div><strong>Free High-Speed Wi-Fi</strong><p>Reliable connection throughout the room</p></div></div>
+            <div class="modal-amenity"><span>☕</span><div><strong>Daily Breakfast Included</strong><p>Full Nepali family breakfast served each morning</p></div></div>
+            <div class="modal-amenity"><span>🏔️</span><div><strong>Private Balcony</strong><p>Sit out and soak in the Himalayan fresh air</p></div></div>
+            <div class="modal-amenity"><span>❄️</span><div><strong>Climate Control</strong><p>Fan cooling and warm blankets for cooler nights</p></div></div>
+            <div class="modal-amenity"><span>🔒</span><div><strong>In-Room Safe</strong><p>Secure storage for valuables and documents</p></div></div>
+          </div>
+
+          <div class="modal-highlights">
+            <div class="modal-highlight-item">
+              <span class="highlight-icon">✦</span>
+              <div>
+                <strong>Best For</strong>
+                <p>Couples, solo travellers, honeymoon retreats</p>
+              </div>
+            </div>
+            <div class="modal-highlight-item">
+              <span class="highlight-icon">🌿</span>
+              <div>
+                <strong>Setting</strong>
+                <p>UNESCO Heritage hill of Changunarayan</p>
+              </div>
+            </div>
+            <div class="modal-highlight-item">
+              <span class="highlight-icon">🍽️</span>
+              <div>
+                <strong>Dining</strong>
+                <p>Breakfast included · In-room tea &amp; coffee</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn-primary modal-book-btn" data-close-modal>Book This Room →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal: Family Heritage Suite -->
+    <div class="room-modal" id="modal-family" role="dialog" aria-modal="true" aria-labelledby="modal-family-title" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel">
+        <button class="modal-close" data-close-modal aria-label="Close room details">✕</button>
+        <div class="modal-hero-img">
+          <img src="images/family-suite.png" alt="Family Heritage Suite interior" loading="lazy" />
+          <div class="modal-tag modal-tag-green">Family Favourite</div>
+        </div>
+        <div class="modal-content">
+          <p class="modal-eyebrow">Accommodation · Suite</p>
+          <h2 id="modal-family-title" class="modal-title">Family Heritage Suite</h2>
+          <p class="modal-intro">The grandest space in the house — designed so that every generation of your family feels at home, comfortable, and connected.</p>
+
+          <div class="modal-section">
+            <h3 class="modal-section-title">About This Suite</h3>
+            <p>The Family Heritage Suite is a generously proportioned multi-room accommodation that draws its character from the rich artistic traditions of Changunarayan. Original local artwork adorns the walls, hand-carved wooden frames line the windows, and every textile tells a story of Newari craftsmanship passed down through generations.</p>
+            <p>Ideal for families with children, multi-generational groups, wedding parties, and close-knit friend groups — this suite offers two premium sleeping areas, a comfortable sitting lounge, and enough space for everyone to breathe, laugh, and gather. Memories are not just made here; they are woven into the very fabric of the room.</p>
+          </div>
+
+          <div class="modal-amenities-grid">
+            <div class="modal-amenity"><span>🛏️</span><div><strong>Twin / Double Beds</strong><p>Two premium sleeping areas with quality bedding</p></div></div>
+            <div class="modal-amenity"><span>🛋️</span><div><strong>Seating Lounge</strong><p>Cosy nook with sofa seating for family gatherings</p></div></div>
+            <div class="modal-amenity"><span>🎨</span><div><strong>Heritage Artwork</strong><p>Original Changunarayan art throughout the suite</p></div></div>
+            <div class="modal-amenity"><span>📶</span><div><strong>Free High-Speed Wi-Fi</strong><p>Reliable connection for the whole family</p></div></div>
+            <div class="modal-amenity"><span>☕</span><div><strong>Daily Breakfast Included</strong><p>Full family-style Nepali breakfast every morning</p></div></div>
+            <div class="modal-amenity"><span>🚿</span><div><strong>Full En-Suite Bathroom</strong><p>Spacious bathroom with hot water, premium toiletries</p></div></div>
+            <div class="modal-amenity"><span>🪟</span><div><strong>Valley Views</strong><p>Wide windows opening onto the green hillscape</p></div></div>
+            <div class="modal-amenity"><span>🎉</span><div><strong>Event-Ready</strong><p>Ideal for wedding groups and family celebrations</p></div></div>
+          </div>
+
+          <div class="modal-highlights">
+            <div class="modal-highlight-item">
+              <span class="highlight-icon">✦</span>
+              <div>
+                <strong>Best For</strong>
+                <p>Families, wedding parties, multi-generational groups</p>
+              </div>
+            </div>
+            <div class="modal-highlight-item">
+              <span class="highlight-icon">🏡</span>
+              <div>
+                <strong>Capacity</strong>
+                <p>Up to 4–5 guests comfortably</p>
+              </div>
+            </div>
+            <div class="modal-highlight-item">
+              <span class="highlight-icon">🎨</span>
+              <div>
+                <strong>Character</strong>
+                <p>Authentic Newari heritage interior decor</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn-primary modal-book-btn" data-close-modal>Book This Suite →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal: Family Breakfast Program -->
+    <div class="room-modal" id="modal-program" role="dialog" aria-modal="true" aria-labelledby="modal-program-title" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel">
+        <button class="modal-close" data-close-modal aria-label="Close details">✕</button>
+        <div class="modal-hero-img">
+          <img src="images/breakfast.png" alt="Family breakfast spread with traditional Nepali food" loading="lazy" />
+          <div class="modal-tag modal-tag-terracotta">Family Program</div>
+        </div>
+        <div class="modal-content">
+          <p class="modal-eyebrow">Dining &amp; Experience · Program</p>
+          <h2 id="modal-program-title" class="modal-title">Family Breakfast Program</h2>
+          <p class="modal-intro">More than a meal — a morning ritual that brings families, friends, and strangers together around food made with genuine love and local pride.</p>
+
+          <div class="modal-section">
+            <h3 class="modal-section-title">About the Program</h3>
+            <p>At Hotel Binayak, breakfast is not an afterthought — it is an event. Our Family Breakfast Program is a curated, family-style morning dining experience served fresh each day on our panoramic terrace. Guests who have visited from across the world consistently call it the highlight of their stay, and our hosts call it <em>mithooo</em> — the Nepali word for something truly, deeply, wonderfully delicious.</p>
+            <p>Everything on the table is sourced locally. The sel roti is made fresh each morning; the eggs come from farm hens; the seasonal vegetables are brought in from nearby hills; and the Himalayan tea is brewed to a gentle, aromatic perfection. For families, it is the moment of the day where everyone gathers, the children help themselves, and the grown-ups finally slow down.</p>
+          </div>
+
+          <div class="modal-amenities-grid">
+            <div class="modal-amenity"><span>🍞</span><div><strong>Fresh Sel Roti</strong><p>Traditional Nepali rice doughnut, made every morning</p></div></div>
+            <div class="modal-amenity"><span>🥚</span><div><strong>Farm-Fresh Eggs</strong><p>Prepared your way — boiled, fried, or omelette</p></div></div>
+            <div class="modal-amenity"><span>🥬</span><div><strong>Seasonal Vegetables</strong><p>Locally sourced, lightly spiced Nepali-style sabzi</p></div></div>
+            <div class="modal-amenity"><span>🧀</span><div><strong>Himalayan Dairy</strong><p>Fresh curd, butter, and local cheese varieties</p></div></div>
+            <div class="modal-amenity"><span>🍵</span><div><strong>Fragrant Himalayan Tea</strong><p>Masala chai or black tea with fresh ginger</p></div></div>
+            <div class="modal-amenity"><span>🌿</span><div><strong>Vegetarian-Friendly</strong><p>All dishes can be served fully vegetarian</p></div></div>
+            <div class="modal-amenity"><span>🌤️</span><div><strong>Terrace Dining</strong><p>Served on the open terrace with valley views</p></div></div>
+            <div class="modal-amenity"><span>👨‍👩‍👧‍👦</span><div><strong>Family-Style Serving</strong><p>Communal platters — everyone eats together</p></div></div>
+          </div>
+
+          <div class="modal-highlights">
+            <div class="modal-highlight-item">
+              <span class="highlight-icon">✦</span>
+              <div>
+                <strong>Best For</strong>
+                <p>Families, groups, wedding guests, solo travellers</p>
+              </div>
+            </div>
+            <div class="modal-highlight-item">
+              <span class="highlight-icon">⏰</span>
+              <div>
+                <strong>Serving Time</strong>
+                <p>7:00 AM – 10:00 AM daily on the terrace</p>
+              </div>
+            </div>
+            <div class="modal-highlight-item">
+              <span class="highlight-icon">🍛</span>
+              <div>
+                <strong>Cuisine</strong>
+                <p>Authentic Newari &amp; Nepali home cooking</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn-primary modal-book-btn" data-close-modal>Reserve Your Table →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== REVIEWS SECTION ========== -->
+    <section class="reviews section-pad" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Guest Stories</p>
+          <h2 id="reviews-heading" class="section-title">Words from Our Guests</h2>
+          <p class="section-subtitle">We are honoured to share the genuine experiences of the wonderful people who have stayed with us.</p>
+          <div class="rating-summary" aria-label="Overall rating: 5 out of 5 stars">
+            <div class="rating-stars" aria-hidden="true">★★★★★</div>
+            <span class="rating-score">5.0 / 5.0</span>
+            <span class="rating-label">Overall Rating</span>
+          </div>
+        </div>
+
+        <!-- Slider -->
+        <div class="slider-wrapper" role="region" aria-label="Guest testimonials slider" aria-roledescription="carousel">
+          <div class="slider-track" id="slider-track">
+
+            <article class="review-card" role="group" aria-roledescription="slide" aria-label="Review by Raju Yonjan">
+              <div class="review-quote-mark" aria-hidden="true">"</div>
+              <blockquote class="review-text">
+                Good place, nice view, good food. A wonderful experience from start to finish — the team at Hotel Binayak made me feel completely at home.
+              </blockquote>
+              <footer class="review-footer">
+                <div class="reviewer-avatar" aria-hidden="true">R</div>
+                <div class="reviewer-info">
+                  <cite class="reviewer-name">Raju Yonjan</cite>
+                  <div class="reviewer-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <span class="reviewer-platform">via Google Reviews</span>
+                </div>
+              </footer>
+            </article>
+
+            <article class="review-card" role="group" aria-roledescription="slide" aria-label="Review by Mountain Park">
+              <div class="review-quote-mark" aria-hidden="true">"</div>
+              <blockquote class="review-text">
+                I recently visited from germany with my friednly for the marriage and we stayed for almost 5 days and theThe place was so good with the best hospitality and there the view was amazing and the breakfast they gave us was <em>mithooo</em>. We absolutely loved every moment and are already planning to return!
+              </blockquote>
+              <footer class="review-footer">
+                <div class="reviewer-avatar reviewer-avatar--green" aria-hidden="true">M</div>
+                <div class="reviewer-info">
+                  <cite class="reviewer-name">Mountain Park</cite>
+                  <div class="reviewer-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <span class="reviewer-platform">via Google Reviews</span>
+                </div>
+              </footer>
+            </article>
+
+            <article class="review-card" role="group" aria-roledescription="slide" aria-label="Review by Aayush Prajapati">
+              <div class="review-quote-mark" aria-hidden="true">"</div>
+              <blockquote class="review-text">
+                Nice place with the most delicious food. Highly recommended for a relaxing stay. The serenity of Changunarayan combined with the genuine warmth of the hosts made this trip unforgettable.
+              </blockquote>
+              <footer class="review-footer">
+                <div class="reviewer-avatar reviewer-avatar--gold" aria-hidden="true">A</div>
+                <div class="reviewer-info">
+                  <cite class="reviewer-name">Aayush Prajapati</cite>
+                  <div class="reviewer-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                  <span class="reviewer-platform">via Google Reviews</span>
+                </div>
+              </footer>
+            </article>
+
+          </div>
+
+          <!-- Slider Controls -->
+          <div class="slider-controls" aria-label="Testimonial navigation">
+            <button class="slider-btn slider-prev" id="slider-prev" aria-label="Previous testimonial">&#8592;</button>
+            <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Testimonial pages">
+              <button class="dot active" role="tab" aria-selected="true" aria-label="Testimonial 1" data-index="0"></button>
+              <button class="dot" role="tab" aria-selected="false" aria-label="Testimonial 2" data-index="1"></button>
+              <button class="dot" role="tab" aria-selected="false" aria-label="Testimonial 3" data-index="2"></button>
+            </div>
+            <button class="slider-btn slider-next" id="slider-next" aria-label="Next testimonial">&#8594;</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 id="contact-heading" class="section-title">Plan Your Perfect Stay</h2>
+          <p class="section-subtitle">We would love to hear from you. Send us a message and our team will get back to you within a few hours.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- Contact Form -->
+          <!-- ================================================
+               FORMSPREE SETUP (takes 2 minutes):
+               1. Go to https://formspree.io — sign up free
+               2. Click "New Form" and name it "Hotel Binayak Enquiries"
+               3. Copy your Form ID (e.g. xpwzabcd)
+               4. Replace YOUR_FORMSPREE_ID in the action below
+               All guest messages will land directly in your email inbox.
+               ================================================ -->
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contact-form"
+                  action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+                  method="POST"
+                  novalidate
+                  aria-label="Booking enquiry form">
+
+              <input type="hidden" name="_subject" value="New Booking Enquiry — Hotel Binayak" />
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="guest-name">Full Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="guest-name" name="guest-name" placeholder="Your full name" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="guest-email">Email Address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="guest-email" name="guest-email" placeholder="your@email.com" required autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="checkin-date">Check-In Date</label>
+                  <input type="date" id="checkin-date" name="checkin-date" autocomplete="off" />
+                </div>
+                <div class="form-group">
+                  <label for="checkout-date">Check-Out Date</label>
+                  <input type="date" id="checkout-date" name="checkout-date" autocomplete="off" />
+                </div>
+              </div>
+              <div class="form-group form-group--full">
+                <label for="room-type">Room Preference</label>
+                <select id="room-type" name="room-type">
+                  <option value="">Select a room type...</option>
+                  <option value="deluxe">Deluxe Valley Room</option>
+                  <option value="family">Family Heritage Suite</option>
+                  <option value="program">Family Breakfast Program</option>
+                  <option value="event">Family Event / Wedding</option>
+                </select>
+              </div>
+              <div class="form-group form-group--full">
+                <label for="guest-message">Message</label>
+                <textarea id="guest-message" name="guest-message" rows="4" placeholder="Tell us about your plans, special requests, or any questions..."></textarea>
+              </div>
+              <button type="submit" class="btn-submit" id="form-submit-btn">
+                <span>Send Enquiry</span>
+                <span class="btn-icon" aria-hidden="true">→</span>
+              </button>
+              <div class="form-success" id="form-success" role="alert" aria-live="polite" hidden>
+                ✅ Enquiry sent! We will reply to your email within a few hours. For instant help, message us on
+                <a href="https://wa.me/9779851042807?text=Hello%20Hotel%20Binayak%2C%20I%20have%20a%20booking%20enquiry." target="_blank" rel="noopener" class="success-wa-link">WhatsApp ↗</a>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact Info + Map -->
+          <div class="contact-info-wrap">
+            <div class="contact-info-card">
+              <h3 class="info-card-title">Find Us</h3>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Address</strong>
+                  <address>Changunarayan Rd,<br />Changunarayan 44600, Nepal</address>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">📞</span>
+                <div>
+                  <strong>Phone</strong>
+                  <a href="tel:+9779851042807" class="info-link">985-1042807</a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">⏰</span>
+                <div>
+                  <strong>Reception Hours</strong>
+                  <span>Open 24 Hours · 7 Days a Week</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">★</span>
+                <div>
+                  <strong>Rating</strong>
+                  <span>5.0 / 5.0 — Exceptional</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">💬</span>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <a href="https://wa.me/9779851042807?text=Hello%20Hotel%20Binayak%2C%20I%20have%20a%20booking%20enquiry." target="_blank" rel="noopener" class="info-link wa-info-link">Chat with us on WhatsApp ↗</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Google Maps Embed -->
+            <div class="map-wrap" aria-label="Google Maps location of Hotel Binayak">
+              <iframe
+                title="Hotel Binayak location on Google Maps"
+                src="https://maps.google.com/maps?q=PC8M%2B8X+Changunarayan&output=embed"
+                width="100%"
+                height="280"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <!-- ========== WHATSAPP FLOAT BUTTON ========== -->
+  <a href="https://wa.me/9779851042807?text=Hello%20Hotel%20Binayak%2C%20I%20have%20a%20booking%20enquiry."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener"
+     aria-label="Chat with us on WhatsApp"
+     title="Chat on WhatsApp">
+    <svg class="wa-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="16" cy="16" r="16" fill="#25D366"/>
+      <path d="M23.5 8.5C21.6 6.6 19.1 5.5 16.4 5.5C11 5.5 6.5 10 6.5 15.4C6.5 17.2 7 18.9 7.8 20.4L6.4 25.5L11.7 24.1C13.1 24.9 14.7 25.3 16.4 25.3C21.8 25.3 26.5 20.8 26.5 15.4C26.5 12.7 25.4 10.2 23.5 8.5ZM16.4 23.6C14.8 23.6 13.3 23.2 12 22.4L11.7 22.2L8.6 23.1L9.5 20.1L9.3 19.8C8.4 18.4 8 16.9 8 15.4C8 10.8 11.8 7 16.4 7C18.6 7 20.6 7.9 22.1 9.4C23.6 10.9 24.5 12.9 24.5 15.4C24.5 20 20.9 23.6 16.4 23.6ZM20.9 17.5C20.6 17.4 19.2 16.7 19 16.6C18.8 16.5 18.6 16.5 18.5 16.7C18.3 17 17.8 17.6 17.7 17.8C17.5 18 17.4 18 17.1 17.9C16.8 17.8 15.8 17.4 14.6 16.4C13.7 15.6 13.1 14.6 12.9 14.3C12.8 14 12.9 13.9 13.1 13.7C13.2 13.6 13.4 13.4 13.5 13.2C13.6 13.1 13.7 12.9 13.7 12.8C13.8 12.6 13.7 12.5 13.7 12.3C13.6 12.2 13 10.8 12.8 10.3C12.6 9.8 12.3 9.9 12.1 9.9H11.6C11.4 9.9 11.1 10 10.9 10.2C10.6 10.5 10 11.1 10 12.4C10 13.7 10.9 15 11 15.1C11.1 15.3 13 18.2 15.9 19.3C18.8 20.4 18.8 20 19.4 20C20 19.9 21.2 19.3 21.4 18.7C21.7 18.1 21.7 17.6 21.6 17.5C21.5 17.5 21.2 17.5 20.9 17.5Z" fill="white"/>
+    </svg>
+    <span class="wa-label">WhatsApp Us</span>
+  </a>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo footer-logo" aria-label="Hotel Binayak home">
+              <span class="logo-icon">✦</span>
+              <div class="logo-text">
+                <span class="logo-name">Hotel Binayak</span>
+                <span class="logo-sub">& Family Home</span>
+              </div>
+            </a>
+            <p class="footer-tagline">Where every guest becomes family, and every moment becomes a memory.</p>
+            <div class="footer-stars" aria-label="5 star rating">★★★★★</div>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <h4 class="footer-nav-title">Quick Links</h4>
+            <ul role="list">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#rooms">Rooms</a></li>
+              <li><a href="#reviews">Reviews</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-contact-block">
+            <h4 class="footer-nav-title">Contact</h4>
+            <address class="footer-address">
+              <p>Changunarayan Rd,</p>
+              <p>Changunarayan 44600, Nepal</p>
+              <p><a href="tel:+9779851042807">985-1042807</a></p>
+            </address>
+          </div>
+
+          <div class="footer-cta-block">
+            <h4 class="footer-nav-title">Ready to Visit?</h4>
+            <p>Experience the magic of Changunarayan and Nepali family hospitality.</p>
+            <a href="#contact" class="btn-primary btn-footer-cta" id="footer-book-btn">Book Now</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-copy">
+          &copy; <span id="footer-year"></span> Hotel Binayak &amp; Family Home. All rights reserved. | Changunarayan, Nepal.
+        </p>
+        <p class="footer-love">Made with ❤️ for our guests</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top of page" title="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
